@@ -1,6 +1,6 @@
 # Hi, I'm Ron
 
-Third-year Computer Science student at the Open University of Israel, specializing in Systems Programming, and a full-stack developer at [Matic](https://matic.co.il), where I build AI tools for students and teachers.
+Third-year Computer Science student at the Open University of Israel and a full-stack developer at [Matic](https://matic.co.il), where I build AI tools for students and teachers.
 
 I like figuring out how things work under the hood, and building tools that solve real problems.
 
@@ -10,25 +10,23 @@ I'm looking for student and junior developer positions in Israel.
 
 | Project | What it does | Tech |
 |---|---|---|
+| [Scene Face and Voice Pipeline](https://github.com/Ronb1238/scene-face-voice-pipeline) | Puts one person's face and voice onto a chosen actor in film scenes, on a home computer. Used for an 18-minute film, built from about 12 hours of voice recordings and 11,800 faces found in home video | Python, PyTorch, OpenCV, ONNX Runtime, FFmpeg |
+| AI tools at Matic (private code) | An AI math teacher that solves, hints at or checks students' exercises from text or a photo, an AI chat tutor in Hebrew using RAG, and a lesson reports app used by the teachers | Python, Claude API, RAG, JavaScript, WordPress |
+| [Spore Empire Fix](https://github.com/Ronb1238/spore-empire-fix) | Found and fixed a rendering bug in a closed-source game: a 16-bit index overflow past 65,535 objects. A runtime patch restores about 3,800 lost objects per frame | C++, x86, Win32, Direct3D 9, Python |
 | [Job Bot](https://github.com/Ronb1238/job-bot) | Collects openings from about 1,800 company career sites, job APIs and email alerts, filters them by hard requirements in English and Hebrew, and ranks them with an LLM | Python, Playwright, Claude API, IMAP, openpyxl |
-| [Two-Pass Assembler](https://github.com/Ronb1238/c-assembler-openu-project) | An assembler for an imaginary CPU, with macros, a symbol table and object file output | C, Make, Linux |
+| [CoE5 Battle Lab](https://github.com/Ronb1238/coe5-battle-lab) | Turns a strategy game into an automated battle simulator: about 29,000 battles across 325 matchups, played unattended and reported to Excel | Python, Windows API, log parsing, openpyxl |
 | [Oral Cancer Data Mining](https://github.com/Ronb1238/oral-cancer-data-mining-analysis) | A full data mining analysis of 85,000 records: classification, association rules, clustering and a neural network | Python, pandas, scikit-learn, mlxtend |
-
-### At Matic (private code)
-
-- **AI math teacher** for matic.co.il: students upload an exercise as text, a photo or a PDF and get a step-by-step solution, hints or a check of their work, with matching Matic videos and worksheets.
-- **AI chat tutor** that answers students in Hebrew in Matic's teaching style, using RAG over the site's learning material.
-- **Lesson reports app** where teachers log each student's lessons, homework, tests and schedule, saved straight into the team's Excel file.
+| [Two-Pass Assembler](https://github.com/Ronb1238/c-assembler-openu-project) | An assembler for an imaginary CPU, with macros, a symbol table and object file output | C, Make, Linux |
 
 ## Tech
 
-**Languages:** Python, JavaScript, C, C++, Java, C#, HTML/CSS
+**Languages:** Python, C, C++, JavaScript, Java, C#, HTML/CSS
 
-**AI and web:** Claude API, LLM integration, RAG, REST APIs, Playwright, WordPress
+**AI and data:** Claude API, LLM integration, RAG, PyTorch, OpenCV, pandas, NumPy, scikit-learn
 
-**Data and ML:** pandas, NumPy, scikit-learn, PyTorch, OpenCV
+**Systems:** reverse engineering, x86, Win32 API, Direct3D 9, Linux
 
-**Tools:** Git, Linux, Render
+**Tools:** Git, Playwright, FFmpeg, Render, WordPress
 
 ## Contact
 
